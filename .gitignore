@@ -1,0 +1,10 @@
+# Built files
+*.o
+*.so
+*.exe
+/contacts
+
+# Personal contact data
+contacts.txt
+contacts.txt.bak
+contacts.txt.tmp
